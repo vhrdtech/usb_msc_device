@@ -27,4 +27,4 @@ install: test
 
 # Bring this checkout up to main
 deploy:
-    if command -v tpm >/dev/null 2>&1; then tpm repos pull usb_msc_device; else git pull --ff-only; fi
+    git pull --ff-only
